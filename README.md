@@ -2,7 +2,7 @@
 
 一款在小星球上行走的第三人称叙事探索游戏。长夜季来临前，发条邮差“嘀嗒”要把最后几封信送到小星球上，每送到一封，那颗星的邮灯就会亮起来。
 
-故事、角色、星球、模型和配乐全部是原创的。这一版用 Unity 6 + HDRP 重做了画面，目前可以玩第一站“发条屿”和第二站“风车星”，其余几站还在移植。
+故事、角色、星球、模型和配乐全部是原创的。配乐和音效都是程序合成的，建议戴耳机。这一版用 Unity 6 + HDRP 重做了画面，目前可以玩第一站“发条屿”和第二站“风车星”，其余几站还在移植。
 
 ## 下载
 
@@ -27,7 +27,7 @@
 | Shift | 快跑 |
 | 空格 | 跳 |
 | E | 互动 / 推进对话 |
-| Esc | 暂停（R 重来本站，1 / 2 去往第一 / 第二站，L 切换中英文，G 切换画质，Q 退出） |
+| Esc | 暂停（R 重来本站，1 / 2 去往第一 / 第二站，V 调音量，L 切换中英文，G 切换画质，Q 退出） |
 | Q（按住） | 送完信之后启程去下一站 |
 | F2 | 切换到材质与光影展台（看模型用），再按一次回到游戏 |
 
@@ -39,6 +39,6 @@
 
 ---
 
-**English**: a third-person story game about a wind-up postman delivering the last letters across tiny planets before the long night. Download `LongNightPost-mac.zip` from Releases and unzip it. The app is not signed or notarized by Apple, so the first launch says Apple could not verify it. Click Done, open System Settings → Privacy & Security, scroll to Security and click Open Anyway next to LongNightPost, then confirm with your password and click Open Anyway again. (On macOS 14 and older, Control-click → Open also works.) Requires macOS 12+; Apple silicon recommended. Stops 1 and 2 are playable in this version (Esc, then 1 or 2 to jump to a stop).
+**English**: a third-person story game about a wind-up postman delivering the last letters across tiny planets before the long night. Download `LongNightPost-mac.zip` from Releases and unzip it. The app is not signed or notarized by Apple, so the first launch says Apple could not verify it. Click Done, open System Settings → Privacy & Security, scroll to Security and click Open Anyway next to LongNightPost, then confirm with your password and click Open Anyway again. (On macOS 14 and older, Control-click → Open also works.) Requires macOS 12+; Apple silicon recommended. Stops 1 and 2 are playable in this version (Esc, then 1 or 2 to jump to a stop; V changes the volume). Music and sound are synthesized; headphones recommended.
 
 这个仓库只存放打包好的安装包，由脚本自动发布。
